@@ -87,9 +87,9 @@ export const featuredProjects: FeaturedProject[] = [
     ],
     links: [
       { label: 'Live Demo', href: 'https://brendanandmorgan.com/' },
-      { label: 'GitHub', href: '#', placeholder: true },
+      { label: 'GitHub', href: 'https://github.com/Bmorrissey34/WeddingPage' },
     ],
-    repoNames: ['wedding-website', 'wedding-rsvp', 'brendanandmorgan'],
+    repoNames: ['wedding-website', 'wedding-rsvp', 'brendanandmorgan', 'WeddingPage'],
   },
   {
     name: 'Hotel Pricing Project',
