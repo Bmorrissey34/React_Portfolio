@@ -4,9 +4,7 @@ import { Card, SectionHeading } from '@/components/ui';
 export function ExperienceSection() {
   return (
     <section id="experience" className="mx-auto w-[min(1120px,calc(100%-1rem))] scroll-mt-24 py-16">
-      <SectionHeading eyebrow="Background" title="Experience">
-        Practical technical work across software projects, IT support, documentation, automation, and AI-assisted development.
-      </SectionHeading>
+      <SectionHeading eyebrow="Background" title="Experience" />
       <div className="grid gap-4">
         {experience.map((item) => (
           <Card className="grid gap-5 p-5 md:grid-cols-[0.42fr_1fr]" key={`${item.title}-${item.organization}`}>

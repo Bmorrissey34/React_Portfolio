@@ -74,9 +74,7 @@ export function GitHubRepos() {
   return (
     <section className="border-y border-slate-400/20">
       <div className="mx-auto w-[min(1120px,calc(100%-1rem))] py-16">
-        <SectionHeading eyebrow="More on GitHub" title="Recent Public Repositories">
-          Auto-pulled repositories are listed separately so they support the featured work without competing with it.
-        </SectionHeading>
+        <SectionHeading eyebrow="More on GitHub" title="Recent Public Repositories" />
 
         <Card className="p-5">
           {status === 'loading' ? <p className="text-muted">Loading recent repositories...</p> : null}
