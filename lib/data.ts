@@ -30,7 +30,7 @@ export const profile: Profile = {
   intro:
     'I build real-world applications using React, Next.js, Firebase, Java, Spring Boot, and Python. My background combines software development, IT support, automation, and systems troubleshooting, giving me a practical approach to building and debugging applications.',
   location: 'Atlanta, GA',
-  email: 'bmorrissey@ggc.edu',
+  email: 'brendanmorrissey34@gmail.com',
   github: 'https://github.com/Bmorrissey34',
   linkedin: 'https://www.linkedin.com/in/brendan-morrissey-663468158/',
   resume: '/Brendan_Morrissey_Resume.pdf',
