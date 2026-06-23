@@ -51,6 +51,8 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: 'GGC Maps',
     description: 'Interactive campus map and room search tool for Georgia Gwinnett College.',
+    image: '/project-screenshots/ggc-maps.png',
+    imageAlt: 'GGC Maps live campus map interface',
     tech: ['Next.js', 'React', 'SVG', 'JSON data', 'custom events', 'responsive UI'],
     bullets: [
       'Built searchable building and room navigation across a large campus dataset.',
@@ -66,6 +68,8 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: 'Nurture Parenting App',
     description: 'Mobile-first tracker for logging sleep, feeding, and play activity.',
+    image: '/project-screenshots/nurture-parenting-app.png',
+    imageAlt: 'Nurture Parenting App dashboard view',
     tech: ['Next.js', 'Firebase Auth', 'Firestore', 'Firebase Storage', 'Tailwind CSS', 'shadcn/ui'],
     bullets: [
       'Implemented authentication, database-backed activity tracking, and user-facing dashboard flows.',
@@ -81,6 +85,8 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: 'Wedding Website / RSVP Dashboard',
     description: 'Custom wedding website with RSVP collection, admin tools, and guest-facing event pages.',
+    image: '/project-screenshots/wedding-rsvp-dashboard.png',
+    imageAlt: 'Wedding website live homepage',
     tech: ['Next.js', 'React', 'Firebase', 'Firestore', 'Vercel', 'Tailwind CSS'],
     bullets: [
       'Built a production-style site with custom pages, RSVP collection, and admin-only management.',
@@ -96,6 +102,8 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: 'Hotel Pricing Project',
     description: 'Hotel pricing scraper and analysis project built with Java backend tooling.',
+    image: '/project-screenshots/hotel-pricing-project.png',
+    imageAlt: 'Hotel Pricing Project GitHub repository page',
     tech: ['Java', 'Spring Boot', 'Selenium', 'SQLite', 'JPA', 'REST APIs'],
     bullets: [
       'Built a Spring Boot backend to collect and analyze hotel pricing data.',
@@ -108,6 +116,8 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: 'Raspberry Pi Pet Companion Robot',
     description: 'Hardware and software prototype using Raspberry Pi, camera input, obstacle detection, and remote control.',
+    image: '/project-screenshots/pet-companion.png',
+    imageAlt: 'Raspberry Pi Pet Companion Robot GitHub repository page',
     tech: ['Raspberry Pi', 'Python', 'camera module', 'ultrasonic sensor', 'Tailscale', 'LLM experimentation'],
     bullets: [
       'Combined hardware control, camera input, and distance sensing in a pet-companion robot prototype.',
@@ -120,6 +130,8 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: 'Java Text Adventure Game',
     description: 'Object-oriented Java text adventure game with save and load functionality.',
+    image: '/project-screenshots/java-text-adventure.png',
+    imageAlt: 'Java Text Adventure Game GitHub repository page',
     tech: ['Java', 'OOP', 'MVC-style structure', 'file persistence'],
     bullets: [
       'Built gameplay systems for rooms, items, puzzles, monsters, and player state.',
