@@ -11,7 +11,7 @@ export function ResumeSection() {
           <p className="mt-2 leading-7 text-muted">
             Georgia Gwinnett College - B.S. Information Technology, Software Development concentration
           </p>
-          <h3 className="mt-6 text-xl font-bold text-slate-50">Highlights</h3>
+          <h3 className="mt-6 text-xl font-bold text-slate-50">Resume Snapshot</h3>
           <ul className="mt-3 space-y-2 pl-5 text-sm leading-6 text-muted">
             {resumeHighlights.map((highlight) => (
               <li key={highlight}>{highlight}</li>
@@ -21,6 +21,9 @@ export function ResumeSection() {
 
         <Card className="p-5">
           <h3 className="text-xl font-bold text-slate-50">Full Resume PDF</h3>
+          <p className="mt-3 text-sm leading-6 text-muted">
+            Download the full PDF for a complete overview of my experience, education, and technical projects.
+          </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <ButtonLink href={profile.resume} download variant="primary">Download Resume</ButtonLink>
             <ButtonLink href={profile.resume} target="_blank" rel="noreferrer">Open Resume</ButtonLink>

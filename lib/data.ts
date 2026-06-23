@@ -11,13 +11,15 @@ export type Profile = {
 
 export type ProjectLink = {
   label: string;
-  href: string;
+  href?: string;
   placeholder?: boolean;
 };
 
 export type FeaturedProject = {
   name: string;
   description: string;
+  image?: string;
+  imageAlt?: string;
   tech: string[];
   bullets: string[];
   links: ProjectLink[];
@@ -26,9 +28,9 @@ export type FeaturedProject = {
 
 export const profile: Profile = {
   name: 'Brendan Morrissey',
-  headline: 'Software Developer focused on full-stack web apps, Java/Spring Boot, and practical AI-assisted development.',
+  headline: 'Software Developer building full-stack web apps with React, Next.js, Java, and Spring Boot.',
   intro:
-    'I build real-world applications using React, Next.js, Firebase, Java, Spring Boot, and Python. My background combines software development, IT support, automation, and systems troubleshooting, giving me a practical approach to building and debugging applications.',
+    'I build practical applications with React, Next.js, Firebase, Java, Spring Boot, and Python. My background combines software development, IT support, automation, and systems troubleshooting, which helps me approach projects with a builder\'s mindset and a debugger\'s patience.',
   location: 'Atlanta, GA',
   email: 'brendanmorrissey34@gmail.com',
   github: 'https://github.com/Bmorrissey34',
@@ -48,7 +50,7 @@ export const navItems = [
 export const featuredProjects: FeaturedProject[] = [
   {
     name: 'GGC Maps',
-    description: 'Interactive campus map and room-search system for Georgia Gwinnett College.',
+    description: 'Interactive campus map and room search tool for Georgia Gwinnett College.',
     tech: ['Next.js', 'React', 'SVG', 'JSON data', 'custom events', 'responsive UI'],
     bullets: [
       'Built searchable building and room navigation across a large campus dataset.',
@@ -63,7 +65,7 @@ export const featuredProjects: FeaturedProject[] = [
   },
   {
     name: 'Nurture Parenting App',
-    description: 'Mobile-first parenting tracker for logging sleep, feeding, and play activity.',
+    description: 'Mobile-first tracker for logging sleep, feeding, and play activity.',
     tech: ['Next.js', 'Firebase Auth', 'Firestore', 'Firebase Storage', 'Tailwind CSS', 'shadcn/ui'],
     bullets: [
       'Implemented authentication, database-backed activity tracking, and user-facing dashboard flows.',
@@ -78,7 +80,7 @@ export const featuredProjects: FeaturedProject[] = [
   },
   {
     name: 'Wedding Website / RSVP Dashboard',
-    description: 'Custom wedding website with RSVP functionality, admin management, and guest-facing travel/event pages.',
+    description: 'Custom wedding website with RSVP collection, admin tools, and guest-facing event pages.',
     tech: ['Next.js', 'React', 'Firebase', 'Firestore', 'Vercel', 'Tailwind CSS'],
     bullets: [
       'Built a production-style site with custom pages, RSVP collection, and admin-only management.',
@@ -87,13 +89,13 @@ export const featuredProjects: FeaturedProject[] = [
     ],
     links: [
       { label: 'Live Demo', href: 'https://brendanandmorgan.com/' },
-      { label: 'GitHub', href: 'https://github.com/Bmorrissey34/WeddingPage' },
+      { label: 'Repo private / coming soon', placeholder: true },
     ],
     repoNames: ['wedding-website', 'wedding-rsvp', 'brendanandmorgan', 'WeddingPage'],
   },
   {
     name: 'Hotel Pricing Project',
-    description: 'Hotel pricing scraper and analysis project using Java backend tooling.',
+    description: 'Hotel pricing scraper and analysis project built with Java backend tooling.',
     tech: ['Java', 'Spring Boot', 'Selenium', 'SQLite', 'JPA', 'REST APIs'],
     bullets: [
       'Built a Spring Boot backend to collect and analyze hotel pricing data.',
@@ -105,23 +107,23 @@ export const featuredProjects: FeaturedProject[] = [
   },
   {
     name: 'Raspberry Pi Pet Companion Robot',
-    description: 'Hardware/software prototype using Raspberry Pi, camera input, obstacle detection, and remote control.',
+    description: 'Hardware and software prototype using Raspberry Pi, camera input, obstacle detection, and remote control.',
     tech: ['Raspberry Pi', 'Python', 'camera module', 'ultrasonic sensor', 'Tailscale', 'LLM experimentation'],
     bullets: [
-      'Combined hardware control, camera input, and distance sensing into a pet-companion robot prototype.',
+      'Combined hardware control, camera input, and distance sensing in a pet-companion robot prototype.',
       'Implemented manual drive and obstacle-avoidance behavior.',
-      'Experimented with local AI/LLM-assisted vision workflows and remote access.',
+      'Explored local AI-assisted vision workflows and remote access.',
     ],
     links: [{ label: 'GitHub', href: 'https://github.com/Bmorrissey34/Pet-Companion' }],
     repoNames: ['pet-companion-robot', 'raspberry-pi-pet-robot', 'pet-robot', 'Pet-Companion'],
   },
   {
     name: 'Java Text Adventure Game',
-    description: 'Object-oriented Java text adventure game with save/load functionality.',
+    description: 'Object-oriented Java text adventure game with save and load functionality.',
     tech: ['Java', 'OOP', 'MVC-style structure', 'file persistence'],
     bullets: [
       'Built gameplay systems for rooms, items, puzzles, monsters, and player state.',
-      'Implemented save/load and continue-game functionality.',
+      'Implemented save, load, and continue-game functionality.',
       'Practiced object-oriented design, class responsibility, and state management.',
     ],
     links: [{ label: 'GitHub', href: 'https://github.com/Bmorrissey34/TeamJusticeLeague_Spring2025' }],
@@ -150,7 +152,7 @@ export const experience = [
     organization: 'Outlier',
     bullets: [
       'Completed a handful of software-development-focused AI training projects.',
-      'Reviewed and improved AI-assisted coding responses across programming tasks.',
+      'Reviewed and improved AI-assisted coding responses for focused programming tasks.',
       'Built practical judgment around when AI tools are useful and when manual debugging or implementation is needed.',
     ],
   },
@@ -170,7 +172,7 @@ export const skills = {
   Backend: ['Java', 'Spring Boot', 'Node.js', 'Express', 'REST APIs'],
   Databases: ['Firebase', 'Firestore', 'MongoDB', 'SQLite', 'SQL'],
   Tools: ['Git', 'GitHub', 'GitHub Actions', 'Vercel', 'Firebase CLI', 'Selenium', 'PowerShell', 'VS Code'],
-  Other: ['AI-assisted development', 'debugging', 'IT support', 'automation', 'hardware/software integration'],
+  Other: ['AI-assisted development', 'debugging', 'IT support', 'automation', 'hardware and software integration'],
 };
 
 export const resumeHighlights = [
