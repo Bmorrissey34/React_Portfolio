@@ -6,7 +6,7 @@ const PortfolioContainer = lazy(() => import('./components/PortfolioContainer'))
 const App = () => {
   return (
     <div className="App">
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<div className="page-shell">Loading...</div>}>
         <PortfolioContainer />
       </Suspense>
     </div>

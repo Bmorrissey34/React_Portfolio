@@ -64,12 +64,12 @@ export default function Portfolio() {
           <h3 className="project-title">{project.title}</h3>
           <img src={project.image} alt={project.title} className="project-image" />
           <div className="project-links">
-            <a href={project.repoLink} target="_blank" rel="noopener noreferrer">
-              <button className="project-button">Repository</button>
+            <a className="project-button" href={project.repoLink} target="_blank" rel="noopener noreferrer">
+              Repository
             </a>
             {project.liveLink && (
-              <a href={project.liveLink} target="_blank" rel="noopener noreferrer">
-                <button className="project-button">Live Demo</button>
+              <a className="project-button" href={project.liveLink} target="_blank" rel="noopener noreferrer">
+                Live Demo
               </a>
             )}
           </div>
