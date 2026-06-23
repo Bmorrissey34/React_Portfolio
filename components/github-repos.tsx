@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { excludedRepos, featuredProjects, profile } from '@/lib/data';
-import { ButtonLink, Card, SectionHeading } from '@/components/ui';
+import { ButtonLink, Card, Chip, SectionHeading } from '@/components/ui';
 
 type GitHubRepo = {
   id: number;
@@ -10,6 +10,7 @@ type GitHubRepo = {
   html_url: string;
   description: string | null;
   language: string | null;
+  topics?: string[];
   updated_at: string;
   fork: boolean;
 };
@@ -22,6 +23,20 @@ function formatDate(value: string) {
     day: 'numeric',
     year: 'numeric',
   }).format(new Date(value));
+}
+
+function formatTopic(value: string) {
+  return value
+    .split('-')
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
+}
+
+function getRepoToolTags(repo: GitHubRepo) {
+  const tags = [repo.language, ...(repo.topics || []).map(formatTopic)].filter(Boolean) as string[];
+
+  return Array.from(new Set(tags.length > 0 ? tags : ['Code'])).slice(0, 5);
 }
 
 export function GitHubRepos() {
@@ -89,9 +104,13 @@ export function GitHubRepos() {
                 <article className="rounded-lg border border-slate-400/20 bg-background/45 p-4" key={repo.id}>
                   <h3 className="text-lg font-bold text-slate-50">{repo.name}</h3>
                   <p className="mt-2 min-h-12 text-sm leading-6 text-muted">{repo.description || 'Public GitHub repository.'}</p>
-                  <div className="mt-3 flex flex-wrap gap-2 text-xs text-muted">
-                    <span>{repo.language || 'Code'}</span>
-                    <span>Updated {formatDate(repo.updated_at)}</span>
+                  <div className="mt-3 flex flex-wrap gap-2" aria-label={`${repo.name} tools`}>
+                    {getRepoToolTags(repo).map((tag) => (
+                      <Chip key={tag}>{tag}</Chip>
+                    ))}
+                  </div>
+                  <div className="mt-3 text-xs text-muted">
+                    Updated {formatDate(repo.updated_at)}
                   </div>
                   <a className="mt-4 inline-flex font-bold text-sky-200 no-underline hover:text-sky-100" href={repo.html_url} target="_blank" rel="noreferrer">
                     View repository
