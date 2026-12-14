@@ -1,6 +1,7 @@
 import './globals.css';
 import '@fontsource-variable/manrope';
 import { MotionProvider } from '@/components/motion';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   title: 'Brendan Morrissey | Software Developer',
@@ -18,6 +19,7 @@ export default function RootLayout({
       <body className="bg-background text-slate-50 antialiased">
         <noscript><style>{`.motion-toggle, [aria-controls="primary-navigation"] { display: none; } #primary-navigation { display: flex; } .site-header { position: static; }`}</style></noscript>
         <MotionProvider>{children}</MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
