@@ -1,24 +1,17 @@
+import { ArrowUp } from 'lucide-react';
 import { profile } from '@/lib/data';
 
 export function Footer() {
   return (
-    <footer className="mx-auto flex w-[min(1120px,calc(100%-1rem))] flex-col gap-4 border-t border-slate-400/20 py-8 text-muted md:flex-row md:items-center md:justify-between">
-      <div>
-        <strong className="block text-slate-50">{profile.name}</strong>
-        <span>Software Developer</span>
+    <footer className="border-t border-white/10">
+      <div className="section-shell flex flex-col gap-5 py-7 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; {new Date().getFullYear()} {profile.name}</p>
+        <p className="font-mono text-[11px] tracking-wide text-muted/70">Thoughtfully built. Always improving.</p>
+        <a href="#home" className="inline-flex min-h-11 w-fit items-center gap-2 rounded-sm text-sm text-muted transition-colors hover:text-accent">
+          Back to top
+          <ArrowUp className="size-4" aria-hidden="true" />
+        </a>
       </div>
-      <nav className="flex flex-wrap gap-4" aria-label="Footer links">
-        <a className="font-bold text-sky-200 no-underline hover:text-sky-100" href={profile.github} target="_blank" rel="noreferrer">
-          GitHub
-        </a>
-        <a className="font-bold text-sky-200 no-underline hover:text-sky-100" href={profile.linkedin} target="_blank" rel="noreferrer">
-          LinkedIn
-        </a>
-        <a className="font-bold text-sky-200 no-underline hover:text-sky-100" href={`mailto:${profile.email}`}>
-          Email
-        </a>
-      </nav>
-      <p className="m-0">&copy; {new Date().getFullYear()} Brendan Morrissey. All rights reserved.</p>
     </footer>
   );
 }

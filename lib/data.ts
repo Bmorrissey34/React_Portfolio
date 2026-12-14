@@ -168,15 +168,6 @@ export const experience = [
       'Built practical judgment around when AI tools are useful and when manual debugging or implementation is needed.',
     ],
   },
-  {
-    title: 'Technology Consultant',
-    organization: 'Morrissey & Morrissey Inc.',
-    bullets: [
-      'Provided technical support and troubleshooting for small business and personal technology needs.',
-      'Helped diagnose software, hardware, and workflow issues.',
-      'Communicated technical fixes clearly to non-technical users.',
-    ],
-  },
 ];
 
 export const skills = {

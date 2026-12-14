@@ -7,6 +7,11 @@
 
 # testing
 /coverage
+/playwright-report
+/test-results
+/.npm-cache
+/.deploy-worktree
+*.tsbuildinfo
 
 # production
 /build

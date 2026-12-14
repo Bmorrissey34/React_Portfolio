@@ -7,18 +7,21 @@ import { Hero } from '@/components/hero';
 import { Navbar } from '@/components/navbar';
 import { ResumeSection } from '@/components/resume-section';
 import { SkillsSection } from '@/components/skills-section';
+import { ScrollProgress } from '@/components/motion';
 
 export default function Home() {
   return (
     <div className="min-h-screen">
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <ScrollProgress />
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <FeaturedProjects />
-        <GitHubRepos />
         <ExperienceSection />
         <SkillsSection />
         <ResumeSection />
+        <GitHubRepos />
         <ContactSection />
       </main>
       <Footer />

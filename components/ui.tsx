@@ -7,53 +7,27 @@ type ButtonLinkProps = ComponentPropsWithoutRef<'a'> & {
 
 export function ButtonLink({ variant = 'secondary', className = '', children, ...props }: ButtonLinkProps) {
   const variants = {
-    primary: 'border-sky-300/60 bg-accent text-slate-950 hover:bg-sky-300',
-    secondary: 'border-slate-500/30 bg-slate-400/10 text-slate-50 hover:border-sky-300/60 hover:bg-sky-400/10',
-    ghost: 'border-slate-500/30 bg-transparent text-slate-50 hover:border-sky-300/60 hover:bg-sky-400/10',
+    primary: 'button-primary border-cyan-200/60 bg-accent text-slate-950 hover:bg-cyan-100',
+    secondary: 'border-white/15 bg-white/[0.04] text-slate-100 hover:border-cyan-200/45 hover:bg-white/[0.08]',
+    ghost: 'border-transparent bg-transparent text-muted hover:text-white',
   };
-
-  return (
-    <a
-      className={`inline-flex min-h-11 items-center justify-center rounded-lg border px-4 py-2 text-sm font-bold no-underline transition hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-sky-300 focus:ring-offset-2 focus:ring-offset-background sm:w-auto ${variants[variant]} ${className}`}
-      {...props}
-    >
-      {children}
-    </a>
-  );
+  return <a className={`button-link inline-flex min-h-12 items-center justify-center gap-2.5 rounded-xl border px-5 py-3 text-sm font-semibold no-underline transition duration-300 ${variants[variant]} ${className}`} {...props}>{children}</a>;
 }
 
-export function SectionHeading({
-  eyebrow,
-  title,
-  children,
-}: {
-  eyebrow: string;
-  title: string;
-  children?: ReactNode;
-}) {
+export function SectionHeading({ eyebrow, title, children }: { eyebrow: string; title: string; children?: ReactNode }) {
   return (
-    <div className="mb-8 max-w-3xl">
-      <p className="mb-3 text-xs font-extrabold uppercase tracking-[0.14em] text-sky-200">{eyebrow}</p>
-      <h2 className="text-3xl font-extrabold leading-tight text-slate-50 sm:text-5xl">{title}</h2>
-      {children ? <p className="mt-4 text-base leading-7 text-muted">{children}</p> : null}
+    <div className="mb-10 max-w-3xl md:mb-14">
+      <p className="eyebrow mb-4 flex items-center gap-3 text-accent"><span className="h-px w-7 bg-accent/60" aria-hidden="true" />{eyebrow}</p>
+      <h2 className="text-balance text-4xl font-semibold leading-[1.12] tracking-[-0.045em] text-slate-50 sm:text-5xl lg:text-6xl">{title}</h2>
+      {children ? <p className="mt-5 max-w-xl text-base leading-7 text-muted">{children}</p> : null}
     </div>
   );
 }
 
 export function Card({ className = '', children }: { className?: string; children: ReactNode }) {
-  return (
-    <div
-      className={`rounded-lg border border-slate-400/20 bg-gradient-to-b from-surface/95 to-slate-900/95 shadow-card ${className}`}
-    >
-      {children}
-    </div>
-  );
+  return <div className={`surface-card rounded-2xl border border-white/10 bg-surface/75 ${className}`}>{children}</div>;
 }
 
 export function Chip({ children }: { children: ReactNode }) {
-  return (
-    <span className="rounded-full border border-sky-200/25 bg-sky-300/10 px-3 py-1 text-xs font-bold text-sky-100">
-      {children}
-    </span>
-  );
+  return <span className="inline-flex items-center rounded-md border border-white/[0.08] bg-white/[0.035] px-2.5 py-1 font-mono text-[11px] leading-5 text-slate-300">{children}</span>;
 }

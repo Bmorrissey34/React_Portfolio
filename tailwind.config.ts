@@ -9,10 +9,10 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: '#08111f',
-        surface: '#111f33',
-        muted: '#a9b7c8',
-        accent: '#38bdf8',
+        background: '#08090f',
+        surface: '#10121c',
+        muted: '#a4a8ba',
+        accent: '#67e8f9',
       },
       boxShadow: {
         card: '0 24px 70px rgb(0 0 0 / 0.28)',
